@@ -2,8 +2,9 @@
 <p align="center">Engenharia de Computação · PUC Minas · Contagem, MG</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/wagnus"><img src="https://img.shields.io/badge/LinkedIn-000?style=flat-square&logo=linkedin&logoColor=03fc17" alt="LinkedIn"></a>
-  <a href="mailto:1wagnus3@gmail.com"><img src="https://img.shields.io/badge/E--mail-000?style=flat-square&logo=gmail&logoColor=03fc17" alt="E-mail"></a>
+  <a href="https://linkedin.com/in/wagnus"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="16" alt=""> LinkedIn</a>
+  &nbsp;&nbsp;
+  <a href="mailto:1wagnus3@gmail.com"><img src="https://cdn.simpleicons.org/gmail" height="16" alt=""> 1wagnus3@gmail.com</a>
 </p>
 
 <img align="right" alt="" height="170px" src="./src/study.gif">
