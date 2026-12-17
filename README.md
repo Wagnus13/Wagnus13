@@ -1,17 +1,18 @@
-<h2 align="center">Wagnus Corrêa</h2>
+<h2 align="center">Wagnus Souza Corrêa</h2>
 <p align="center">Engenharia de Computação · PUC Minas · Contagem, MG</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/wagnus"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="16" alt=""> LinkedIn</a>
-  &nbsp;&nbsp;
-  <a href="mailto:1wagnus3@gmail.com"><img src="https://cdn.simpleicons.org/gmail" height="16" alt=""> 1wagnus3@gmail.com</a>
+  <a href="https://linkedin.com/in/wagnus"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="16" alt=""></a>&nbsp;<a href="https://linkedin.com/in/wagnus">LinkedIn</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:1wagnus3@gmail.com"><img src="https://cdn.simpleicons.org/gmail" height="16" alt=""></a>&nbsp;<a href="mailto:1wagnus3@gmail.com">1wagnus3@gmail.com</a>
 </p>
 
 <img align="right" alt="" height="170px" src="./src/study.gif">
 
-Comecei na computação ainda criança, escrevendo macros pra automatizar jogos, e hoje curso Engenharia de Computação na PUC Minas. Gosto de projetos que juntam hardware e software: sistemas embarcados, telemetria, automação e bots. Inglês fluente, com curso completo na Fisk.
+Gosto da área de computação desde criança, quando comecei criando macros pra automatizar jogos. Hoje curso Engenharia de Computação na PUC Minas e sempre busco aprender mais e me atualizar sobre tecnologia e programação no geral. Inglês fluente, com curso completo na Fisk.
 
-Fiz o **HackaTruck** (Instituto Eldorado / PUC Minas), com foco em POO, Swift, JavaScript e APIs REST.
+- **HackaTruck**, Instituto Eldorado / PUC Minas: algoritmos, POO, Swift, JavaScript e APIs REST
+- **Imersão DEV com Google Gemini**, Alura
 
 <br clear="right">
 
@@ -20,7 +21,7 @@ Fiz o **HackaTruck** (Instituto Eldorado / PUC Minas), com foco em POO, Swift, J
 **[warden-bot](https://github.com/Wagnus13/warden-bot)** · Python, discord.py, SQLite<br>
 Bot de moderação para Discord com advertências automáticas, atualização pelo GitHub com rollback e detecção de instâncias duplicadas rodando em PCs diferentes.
 
-**[Ajudante para Celíacos](https://github.com/Wagnus13/Ajudante-para-Celiacos)** · JavaScript<br>
+**[Ajudante para Celíacos](https://github.com/Wagnus13/Ajudante-para-Celiacos)** · JavaScript · projeto da PUC<br>
 Site de busca de alimentos e bebidas para celíacos, com correção de digitação usando distância de Levenshtein e sugestões automáticas.
 
 ### Stack
