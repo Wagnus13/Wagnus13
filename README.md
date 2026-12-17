@@ -1,15 +1,8 @@
-<h2 align="center">Wagnus Souza Corrêa</h2>
-<p align="center">Engenharia de Computação · PUC Minas · Contagem, MG</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/wagnus"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="16" alt=""></a>&nbsp;<a href="https://linkedin.com/in/wagnus">LinkedIn</a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:1wagnus3@gmail.com"><img src="https://cdn.simpleicons.org/gmail" height="16" alt=""></a>&nbsp;<a href="mailto:1wagnus3@gmail.com">1wagnus3@gmail.com</a>
-</p>
-
 <img align="right" alt="" height="170px" src="./src/study.gif">
 
-Gosto da área de computação desde criança, quando comecei criando macros pra automatizar jogos. Hoje curso Engenharia de Computação na PUC Minas e sempre busco aprender mais e me atualizar sobre tecnologia e programação no geral. Inglês fluente, com curso completo na Fisk.
+Comecei na computação ainda criança, escrevendo macros pra automatizar jogos, e hoje curso Engenharia de Computação na PUC Minas. Gosto de projetos que juntam hardware e software, de automação e de bots. Inglês fluente, com curso completo na Fisk.
+
+<img src="https://cdn.simpleicons.org/gmail" height="14" alt="">&nbsp;<a href="mailto:1wagnus3@gmail.com">1wagnus3@gmail.com</a>
 
 - **HackaTruck**, Instituto Eldorado / PUC Minas: algoritmos, POO, Swift, JavaScript e APIs REST
 - **Imersão DEV com Google Gemini**, Alura

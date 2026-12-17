@@ -98,7 +98,7 @@ def card(largura, altura, titulo, corpo):
   .l {{ fill: {TEXT}; font-size: 14px; }}
   .v {{ fill: {GREEN}; font-size: 14px; font-weight: 600; }}
   .m {{ fill: {MUTED}; font-size: 12px; }}
-  .row {{ opacity: 0; animation: in 1s ease forwards; }}
+  .row {{ opacity: 0; animation: in 2s ease forwards; }}
   @keyframes in {{ to {{ opacity: 1; }} }}
 </style>
 <rect x="0.5" y="0.5" width="{largura - 1}" height="{altura - 1}" rx="4" fill="{BG}" stroke="{BORDER}"/>
@@ -113,7 +113,7 @@ def svg_stats(stats):
     for i, (rotulo, valor) in enumerate(stats):
         y = 78 + i * 30
         linhas.append(
-            f'<g class="row" style="animation-delay:{300 + i * 400}ms">'
+            f'<g class="row" style="animation-delay:{600 + i * 800}ms">'
             f'<text x="24" y="{y}" class="l">&gt; {escape(rotulo)}</text>'
             f'<text x="{W - 24}" y="{y}" class="v" text-anchor="end">{valor}</text></g>'
         )
@@ -133,7 +133,7 @@ def svg_langs(langs, limite=6):
         cx, cy = 24 + col * 190, 104 + lin * 34
         pct = 100 * tam / total
         partes.append(
-            f'<g class="row" style="animation-delay:{300 + i * 400}ms">'
+            f'<g class="row" style="animation-delay:{600 + i * 800}ms">'
             f'<circle cx="{cx + 5}" cy="{cy - 4}" r="6" fill="{cor}"/>'
             f'<text x="{cx + 16}" y="{cy}" class="l">{escape(nome)}</text>'
             f'<text x="{cx + 170}" y="{cy}" class="m" text-anchor="end">{pct:.1f}%</text></g>'
