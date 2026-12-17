@@ -18,6 +18,7 @@ BORDER = "#00fee3"
 GREEN = "#03fc17"
 TEXT = "#ffffff"
 MUTED = "#8b8b8b"
+W, H = 420, 220
 FONT = "'Fira Code', Consolas, 'Courier New', monospace"
 IGNORAR = {"HTML", "CSS", "SCSS", "Batchfile", "PowerShell"}
 
@@ -93,15 +94,15 @@ def card(largura, altura, titulo, corpo):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{largura}" height="{altura}" viewBox="0 0 {largura} {altura}">
 <style>
   text {{ font-family: {FONT}; }}
-  .t {{ fill: {GREEN}; font-size: 15px; font-weight: 600; }}
-  .l {{ fill: {TEXT}; font-size: 13px; }}
-  .v {{ fill: {GREEN}; font-size: 13px; font-weight: 600; }}
-  .m {{ fill: {MUTED}; font-size: 11px; }}
-  .row {{ opacity: 0; animation: in .5s ease forwards; }}
+  .t {{ fill: {GREEN}; font-size: 17px; font-weight: 600; }}
+  .l {{ fill: {TEXT}; font-size: 14px; }}
+  .v {{ fill: {GREEN}; font-size: 14px; font-weight: 600; }}
+  .m {{ fill: {MUTED}; font-size: 12px; }}
+  .row {{ opacity: 0; animation: in 1s ease forwards; }}
   @keyframes in {{ to {{ opacity: 1; }} }}
 </style>
 <rect x="0.5" y="0.5" width="{largura - 1}" height="{altura - 1}" rx="4" fill="{BG}" stroke="{BORDER}"/>
-<text x="20" y="32" class="t">{escape(titulo)}</text>
+<text x="24" y="38" class="t">{escape(titulo)}</text>
 {corpo}
 </svg>
 """
@@ -110,35 +111,34 @@ def card(largura, altura, titulo, corpo):
 def svg_stats(stats):
     linhas = []
     for i, (rotulo, valor) in enumerate(stats):
-        y = 66 + i * 28
+        y = 78 + i * 30
         linhas.append(
-            f'<g class="row" style="animation-delay:{i * 120}ms">'
-            f'<text x="20" y="{y}" class="l">&gt; {escape(rotulo)}</text>'
-            f'<text x="330" y="{y}" class="v" text-anchor="end">{valor}</text></g>'
+            f'<g class="row" style="animation-delay:{300 + i * 400}ms">'
+            f'<text x="24" y="{y}" class="l">&gt; {escape(rotulo)}</text>'
+            f'<text x="{W - 24}" y="{y}" class="v" text-anchor="end">{valor}</text></g>'
         )
-    return card(350, 66 + len(stats) * 28, f"{USER} // stats", "\n".join(linhas))
+    return card(W, H, f"{USER} // stats", "\n".join(linhas))
 
 
 def svg_langs(langs, limite=6):
     top = sorted(langs.items(), key=lambda kv: kv[1][0], reverse=True)[:limite]
     total = sum(v[0] for _, v in top) or 1
-    partes, x = [], 20
+    partes, x = [], 24
     for nome, (tam, cor) in top:
-        w = 260 * tam / total
-        partes.append(f'<rect x="{x:.1f}" y="48" width="{w:.1f}" height="8" fill="{cor}"/>')
+        w = (W - 48) * tam / total
+        partes.append(f'<rect x="{x:.1f}" y="58" width="{w:.1f}" height="10" fill="{cor}"/>')
         x += w
     for i, (nome, (tam, cor)) in enumerate(top):
         col, lin = i % 2, i // 2
-        cx, cy = 20 + col * 140, 84 + lin * 24
+        cx, cy = 24 + col * 190, 104 + lin * 34
         pct = 100 * tam / total
         partes.append(
-            f'<g class="row" style="animation-delay:{i * 100}ms">'
-            f'<circle cx="{cx + 5}" cy="{cy - 4}" r="5" fill="{cor}"/>'
+            f'<g class="row" style="animation-delay:{300 + i * 400}ms">'
+            f'<circle cx="{cx + 5}" cy="{cy - 4}" r="6" fill="{cor}"/>'
             f'<text x="{cx + 16}" y="{cy}" class="l">{escape(nome)}</text>'
-            f'<text x="{cx + 128}" y="{cy}" class="m" text-anchor="end">{pct:.1f}%</text></g>'
+            f'<text x="{cx + 170}" y="{cy}" class="m" text-anchor="end">{pct:.1f}%</text></g>'
         )
-    altura = 84 + ((len(top) + 1) // 2) * 24
-    return card(300, altura, "linguagens", "\n".join(partes))
+    return card(W, H, "linguagens", "\n".join(partes))
 
 
 def main():

@@ -45,8 +45,8 @@ Site de busca de alimentos e bebidas para celíacos, com correção de digitaç�
 ### Atividade
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/stats.svg" height="190" alt="Estatísticas">
-  <img src="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/langs.svg" height="190" alt="Linguagens">
+  <img src="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/stats.svg" width="420" alt="Estatísticas">
+  <img src="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/langs.svg" width="420" alt="Linguagens">
 </p>
 
 <picture>
