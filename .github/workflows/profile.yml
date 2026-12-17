@@ -20,6 +20,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: stats
+        continue-on-error: true
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: python scripts/stats.py dist
+
       - name: snake
         uses: Platane/snk@v3
         with:
@@ -27,12 +33,6 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=#02a80f&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
             dist/snake-dark.svg?palette=github-dark&color_snake=#03fc17&color_dots=#161b22,#0e4429,#006d32,#26a641,#00fee3
-
-      - name: stats
-        continue-on-error: true
-        env:
-          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
-        run: python scripts/stats.py dist
 
       - name: publicar no branch output
         uses: crazy-max/ghaction-github-pages@v4
