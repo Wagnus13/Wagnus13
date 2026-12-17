@@ -1,74 +1,54 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=03fc17&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
-  </a>
-</div>
+<h2 align="center">Wagnus Corrêa</h2>
+<p align="center">Engenharia de Computação · PUC Minas · Contagem, MG</p>
 
-#
+<p align="center">
+  <a href="https://linkedin.com/in/wagnus"><img src="https://img.shields.io/badge/LinkedIn-000?style=flat-square&logo=linkedin&logoColor=03fc17" alt="LinkedIn"></a>
+  <a href="mailto:1wagnus3@gmail.com"><img src="https://img.shields.io/badge/E--mail-000?style=flat-square&logo=gmail&logoColor=03fc17" alt="E-mail"></a>
+</p>
 
-<p align="center"> Estudante de Engenharia de Computação na PUC Minas, e também fluente em inglês, graduado gramaticalmente com nível B2 (MET) pela Fisk. Além de aprimorar contantemente minha grámatica em inglês, sempre busco aprender mais e atualizar meus conhecimentos sobre tecnologia, design e programação em geral.
+<img align="right" alt="" height="170px" src="./src/study.gif">
 
-#
+Comecei na computação ainda criança, escrevendo macros pra automatizar jogos, e hoje curso Engenharia de Computação na PUC Minas. Gosto de projetos que juntam hardware e software: sistemas embarcados, telemetria, automação e bots. Inglês fluente, com curso completo na Fisk.
 
-<img align="right" alt="" height="190px" src="./src/study.gif">
+Fiz o **HackaTruck** (Instituto Eldorado / PUC Minas), com foco em POO, Swift, JavaScript e APIs REST.
 
-<h3 align="left">Connect with me!</h3>
+<br clear="right">
 
+### Projetos
 
-<h3 align="left">My Stack ~</h3>
+**[warden-bot](https://github.com/Wagnus13/warden-bot)** · Python, discord.py, SQLite<br>
+Bot de moderação para Discord com advertências automáticas, atualização pelo GitHub com rollback e detecção de instâncias duplicadas rodando em PCs diferentes.
 
-<div align="left">
-  Learned already:
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-plain.svg" height="35" alt="c logo"  />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg" height="35" alt="cpp logo"/>
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-plain.svg" height="35" alt="csharp logo"/>
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/replit/replit-original.svg" height="35" alt="replit logo"/>
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" height="35" alt="canva logo"/>
-  <img width="8" />
-  
-  Mid-knowledge:
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="35" alt="python logo"/>
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="35" alt="javascript logo"/>
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" height="35" alt="arduino logo"/>
-  <img width="8" />
-  
-  Low-knowledge:
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" height="35" alt="html5 logo"/>
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" height="35" alt="lua logo"/>
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" height="35" alt="blender logo"/>
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-plain.svg" height="35" alt="azure logo"/>
-  <img width="8" />
-  
-</div>
+**[Ajudante para Celíacos](https://github.com/Wagnus13/Ajudante-para-Celiacos)** · JavaScript<br>
+Site de busca de alimentos e bebidas para celíacos, com correção de digitação usando distância de Levenshtein e sugestões automáticas.
 
-#
+### Stack
 
-<div style="text-align: center;" align="center">
-  <h3>* GitHub Stats *</h3>
-  <br>
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Wagnus13&hide_title=true&show_icons=true&include_all_commits=true&count_private=true&line_height=25&hide=issues&bg_color=000&title_color=03fc17&text_color=FFF&border_radius=3&border_color=00fee3&icon_color=03fc17&theme=jolly" alt="GitHub stats">
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-plain.svg" height="32" alt="C" title="C">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg" height="32" alt="C++" title="C++">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-plain.svg" height="32" alt="C#" title="C#">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="32" alt="Python" title="Python">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" height="32" alt="JavaScript" title="JavaScript">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" height="32" alt="Dart" title="Dart">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" height="32" alt="Flutter" title="Flutter">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" height="32" alt="Swift" title="Swift">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" height="32" alt="Lua" title="Lua">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" height="32" alt="Arduino / ESP32" title="Arduino / ESP32">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="32" alt="SQLite" title="SQLite">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="32" alt="Linux" title="Linux">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="32" alt="Git" title="Git">
+</p>
 
-  <a href="https://github.com/Wagnus13/github-readme-stats">
-    <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Wagnus13&line_height=10&card_width=290&layout=compact&hide_title=false&count_private=true&langs_count=4&show_icons=true&title_color=03fc17&hide=html,css&bg_color=000&text_color=8B8B8B&border_radius=3&border_color=00fee3&count_private=true" alt="Most Used Languages">
-  </a>
-</div>
+### Atividade
 
-
-#
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/stats.svg" height="190" alt="Estatísticas">
+  <img src="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/langs.svg" height="190" alt="Linguagens">
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/snake.svg">
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Wagnus13/Wagnus13/output/snake.svg">
 </picture>
-<br>
-<br>
