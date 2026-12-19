@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220">
+<style>
+  text { font-family: 'Fira Code', Consolas, 'Courier New', monospace; }
+  .t { fill: #03fc17; font-size: 17px; font-weight: 600; }
+  .l { fill: #ffffff; font-size: 14px; }
+  .v { fill: #03fc17; font-size: 14px; font-weight: 600; }
+  .m { fill: #8b8b8b; font-size: 12px; }
+  .row { opacity: 0; animation: in 2s ease forwards; }
+  @keyframes in { to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="419" height="219" rx="4" fill="#000000" stroke="#00fee3"/>
+<text x="24" y="38" class="t">Wagnus13 // stats</text>
+<g class="row" style="animation-delay:600ms"><text x="24" y="78" class="l">&gt; Commits no último ano</text><text x="396" y="78" class="v" text-anchor="end">36</text></g>
+<g class="row" style="animation-delay:1400ms"><text x="24" y="108" class="l">&gt; Pull requests</text><text x="396" y="108" class="v" text-anchor="end">0</text></g>
+<g class="row" style="animation-delay:2200ms"><text x="24" y="138" class="l">&gt; Issues</text><text x="396" y="138" class="v" text-anchor="end">9</text></g>
+<g class="row" style="animation-delay:3000ms"><text x="24" y="168" class="l">&gt; Repositórios</text><text x="396" y="168" class="v" text-anchor="end">11</text></g>
+<g class="row" style="animation-delay:3800ms"><text x="24" y="198" class="l">&gt; Estrelas</text><text x="396" y="198" class="v" text-anchor="end">0</text></g>
+</svg>
